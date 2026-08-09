@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerajinan Tangan Ny. Antonia — Anyaman Bambu & Rotan Lokal</title>
+    <meta
+      name="description"
+      content="Toko daring kerajinan tangan lokal Ny. Antonia: aneka anyaman bambu dan rotan buatan pengrajin desa."
+    />
+    <link rel="icon" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <img
+            src="logo.png"
+            alt="Logo Kerajinan Tangan Ny. Antonia"
+            class="brand-logo"
+          />
+          <span class="brand-text">
+            <span class="brand-name">Kerajinan Tangan</span>
+            <span class="brand-owner">Ny. Antonia</span>
+          </span>
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <a href="#produk">Produk</a>
+          <a href="#cerita">Cerita Kami</a>
+          <a href="#proses">Proses Pembuatan</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#kontak" class="nav-cta">Pesan Sekarang</a>
+        </nav>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-weave-pattern" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            Anyaman Bambu &middot; Anyaman Rotan &middot; Anyaman Lontar
+            &middot; Anyaman Gebang
+          </p>
+          <h1>Tangan-tangan desa,<br />merajut cerita yang bertahan.</h1>
+          <p class="hero-lead">
+            Setiap keranjang dan wadah anyaman di sini dibuat langsung oleh
+            pengrajin lokal binaan Ny. Antonia bukan hasil pabrik, tapi hasil
+            sabar menunggu dan menganyam dengan tangan.
+          </p>
+          <div class="hero-actions">
+            <a href="#produk" class="btn btn-primary">Lihat Semua Produk</a>
+            <a href="#cerita" class="btn btn-ghost">Kenali Kisah Kami</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>2+</dt>
+              <dd>Tahun berdiri</dd>
+            </div>
+            <div>
+              <dt>10</dt>
+              <dd>Anggota pengrajin</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>Buatan tangan</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="produk1.png"
+            alt="Keranjang anyaman bambu buatan tangan"
+            class="hero-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE STRIP ===== -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Anyaman Bambu</span><span>&bull;</span> <span>Anyaman Gebang</span
+        ><span>&bull;</span> <span>Anyaman Lontar</span><span>&bull;</span>
+        <span>Anyaman Rotan</span><span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- ===== PRODUK ===== -->
+    <section class="section" id="produk">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Etalase Kami</p>
+          <h2>Dipilih dari meja anyam &amp; tungku bakar</h2>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn is-active" data-filter="semua">
+            Semua
+          </button>
+          <button class="filter-btn" data-filter="bambu">Anyaman Bambu</button>
+          <button class="filter-btn" data-filter="rotan">Anyaman Rotan</button>
+          <button class="filter-btn" data-filter="lontar">
+            Anyaman Lontar
+          </button>
+          <button class="filter-btn" data-filter="gebang">
+            Anyaman Gebang
+          </button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="bambu">
+            <div class="product-media">
+              <img
+                src="produk1.png"
+                alt="Keranjang anyaman bambu Sentosa"
+              />
+              <span class="badge">Terlaris</span>
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Bambu</p>
+              <h3>Keranjang Anyam "Sentosa"</h3>
+              <p class="product-desc">
+                Keranjang serbaguna dari bambu petung pilihan, cocok untuk
+                penyimpanan atau hantaran.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 145.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Keranjang Anyam Sentosa"
+                  data-price="145000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bambu">
+            <div class="product-media">
+              <img src="produk2.png" alt="Tudung saji anyaman bambu" />
+              <span class="badge badge-alt">Baru</span>
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Bambu</p>
+              <h3>Tudung Saji "Rumah Kita"</h3>
+              <p class="product-desc">
+                Tudung saji anyaman rapat, menjaga makanan tetap hangat dan
+                bebas debu.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 120.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Tudung Saji Rumah Kita"
+                  data-price="120000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bambu">
+            <div class="product-media">
+              <img src="produk3.png" alt="Tampah anyaman bambu" />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Bambu</p>
+              <h3>Tampah Hias "Sawah Elok"</h3>
+              <p class="product-desc">
+                Tampah anyaman halus, cocok dipajang di dinding atau untuk
+                sajian tradisional.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 75.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Tampah Hias Sawah Elok"
+                  data-price="75000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="rotan">
+            <div class="product-media">
+              <img src="produk4.png" alt="Tempat buah anyaman rotan" />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Rotan</p>
+              <h3>Wadah Buah "Panen Pagi"</h3>
+              <p class="product-desc">
+                Anyaman rotan rapat, ringan dibawa, cocok jadi pajangan meja
+                makan.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 95.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Wadah Buah Panen Pagi"
+                  data-price="95000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="rotan">
+            <div class="product-media">
+              <img src="produk5.png" alt="Tas anyaman rotan" />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Rotan</p>
+              <h3>Tas Anyam "Jalan Pagi"</h3>
+              <p class="product-desc">
+                Tas rotan ringan dengan tali kulit sintetis, kuat untuk dipakai
+                harian.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 165.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Tas Anyam Jalan Pagi"
+                  data-price="165000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="rotan">
+            <div class="product-media">
+              <img
+                src="produk6.png"
+                alt="Keranjang laundry anyaman rotan"
+              />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Rotan</p>
+              <h3>Keranjang Serbaguna "Rapi Selalu"</h3>
+              <p class="product-desc">
+                Keranjang besar untuk menyimpan pakaian atau mainan, kokoh dan
+                tahan lama.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 180.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Keranjang Serbaguna Rapi Selalu"
+                  data-price="180000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lontar">
+            <div class="product-media">
+              <img
+                src="produk7.png"
+                alt="Keranjang belanja anyaman daun lontar"
+              />
+              <span class="badge">Terlaris</span>
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Lontar</p>
+              <h3>Keranjang Belanja "Pasar Pagi"</h3>
+              <p class="product-desc">
+                Keranjang belanja dari daun lontar kering, kuat dipakai
+                bolak-balik ke pasar.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 110.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Keranjang Belanja Pasar Pagi"
+                  data-price="110000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lontar">
+            <div class="product-media">
+              <img
+                src="produk8.png"
+                alt="Tempat tisu anyaman daun lontar"
+              />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Lontar</p>
+              <h3>Tempat Tisu "Meja Rapi"</h3>
+              <p class="product-desc">
+                Kotak tisu anyaman lontar, mempercantik meja tamu maupun meja
+                kerja.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 60.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Tempat Tisu Meja Rapi"
+                  data-price="60000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lontar">
+            <div class="product-media">
+              <img
+                src="produk9.png"
+                alt="Gantungan lampu anyaman daun lontar"
+              />
+              <span class="badge badge-alt">Baru</span>
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Lontar</p>
+              <h3>Gantungan Lampu "Cahaya Senja"</h3>
+              <p class="product-desc">
+                Kap lampu gantung anyaman lontar, memberi cahaya hangat berpola
+                alami.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 135.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Gantungan Lampu Cahaya Senja"
+                  data-price="135000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gebang">
+            <div class="product-media">
+              <img
+                src="produk10.png"
+                alt="Tempat sampah anyaman daun gebang"
+              />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Gebang</p>
+              <h3>Tempat Sampah "Bersih Selalu"</h3>
+              <p class="product-desc">
+                Tempat sampah anyaman gebang, kokoh dan ramah lingkungan untuk
+                dalam rumah.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 90.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Tempat Sampah Bersih Selalu"
+                  data-price="90000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gebang">
+            <div class="product-media">
+              <img
+                src="produk11.png"
+                alt="Wadah buah anyaman daun gebang"
+              />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Gebang</p>
+              <h3>Wadah Buah "Segar Rumah"</h3>
+              <p class="product-desc">
+                Wadah buah anyaman gebang, kokoh menampung buah dengan tampilan
+                alami.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 80.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Wadah Buah Segar Rumah"
+                  data-price="80000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gebang">
+            <div class="product-media">
+              <img src="produk12.png" alt="Vas bunga anyaman daun gebang" />
+            </div>
+            <div class="product-body">
+              <p class="product-cat">Anyaman Gebang</p>
+              <h3>Vas Bunga "Kuntum Desa"</h3>
+              <p class="product-desc">
+                Vas anyaman gebang untuk bunga kering maupun bunga potong segar.
+              </p>
+              <div class="product-foot">
+                <span class="price">Rp 70.000</span>
+                <button
+                  class="btn-add"
+                  data-name="Vas Bunga Kuntum Desa"
+                  data-price="70000"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>
+          Belum ada produk pada kategori ini.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== CERITA ===== -->
+    <section class="section section-alt" id="cerita">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <img
+            src="logo.png"
+            alt="Medali logo Ny. Antonia"
+            class="story-badge"
+          />
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Cerita Kami</p>
+          <h2>
+            Usaha keluarga, dari halaman rumah Ny. Antonia untuk meja makanmu.
+          </h2>
+          <p>
+            Berawal dari kebiasaan menganyam tikar di teras rumah, Ny. Antonia
+            mengajak anggota keluarga untuk ikut menganyam bambu dan rotan.
+            Kini, toko keluarga ini telah berdiri lebih dari 2 tahun dan
+            dijalankan bersama 10 anggota pengrajin di bawah satu nama:
+            <strong>Kerajinan Tangan Ny. Antonia</strong>.
+          </p>
+          <p>
+            Kami percaya kerajinan tangan lokal bukan sekadar barang, tapi
+            warisan keterampilan yang perlu terus hidup — dan layak dibayar
+            setara dengan kerja kerasnya.
+          </p>
+          <ul class="story-points">
+            <li>Bahan baku dari alam sekitar desa</li>
+            <li>Upah pengrajin dibayar adil, bukan borongan murah</li>
+            <li>Setiap produk melalui pemeriksaan kualitas tangan langsung</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROSES ===== -->
+    <section class="section" id="proses">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Proses Pembuatan</p>
+          <h2>Empat tahap, tanpa mesin pabrik</h2>
+        </div>
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="process-mark">Tahap Pertama</span>
+            <h3>Memilih Bahan</h3>
+            <p>
+              Bambu dan rotan pilihan dipilih langsung dari pemasok desa
+              sekitar.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="process-mark">Tahap Kedua</span>
+            <h3>Membentuk &amp; Menganyam</h3>
+            <p>
+              Dikerjakan dengan tangan menggunakan alat tradisional, tanpa
+              cetakan mesin.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="process-mark">Tahap Ketiga</span>
+            <h3>Finishing Alami</h3>
+            <p>
+              Pewarnaan dan pelapisan memakai bahan alami agar aman dan ramah
+              lingkungan.
+            </p>
+          </div>
+          <div class="process-card">
+            <span class="process-mark">Tahap Terakhir</span>
+            <h3>Periksa &amp; Kemas</h3>
+            <p>
+              Setiap produk diperiksa satu per satu sebelum dikemas dan dikirim
+              ke pelanggan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONI ===== -->
+    <section class="section section-alt" id="testimoni">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Kata Pelanggan</p>
+          <h2>Cerita dari yang sudah memesan</h2>
+        </div>
+        <div class="testi-grid">
+          <blockquote class="testi-card">
+            <p>
+              &ldquo;Keranjang anyamnya kokoh sekali, sudah setahun dipakai
+              belanja pasar tetap rapi.&rdquo;
+            </p>
+            <footer>— Ratna, Malang</footer>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p>
+              &ldquo;Tudung sajinya rapi sekali anyamannya, jadi andalan di
+              dapur setiap hari.&rdquo;
+            </p>
+            <footer>— Bagas, Yogyakarta</footer>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p>
+              &ldquo;Tas anyam rotannya kuat dan ringan, sering saya pakai
+              belanja ke pasar.&rdquo;
+            </p>
+            <footer>— Cinta, Kupang</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAK / PESAN ===== -->
+    <section class="section" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Pesan Sekarang</p>
+          <h2>Isi Formulir, Kami Hubungi Balik</h2>
+          <p>
+            Tuliskan produk yang kamu minati dan kami akan mengonfirmasi
+            ketersediaan serta ongkos kirim melalui WhatsApp atau email.
+          </p>
+          <div class="contact-info">
+            <p><strong>WhatsApp</strong><br />0812-3456-7890</p>
+            <p><strong>Email</strong><br />halo@kerajinanantonia.id</p>
+            <p>
+              <strong>Lokasi</strong><br />Watulajar, Kec. Riung,<br />Kab.
+              Ngada, Nusa Tenggara Timur
+            </p>
+          </div>
+        </div>
+
+        <form class="order-form" id="orderForm" novalidate>
+          <div class="form-row">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Nama kamu"
+              required
+            />
+            <span class="error-msg" id="err-nama"></span>
+          </div>
+          <div class="form-row">
+            <label for="whatsapp">Nomor WhatsApp</label>
+            <input
+              type="tel"
+              id="whatsapp"
+              name="whatsapp"
+              placeholder="08xx-xxxx-xxxx"
+              required
+            />
+            <span class="error-msg" id="err-whatsapp"></span>
+          </div>
+          <div class="form-row">
+            <label for="produkPilihan">Produk yang Diminati</label>
+            <select id="produkPilihan" name="produkPilihan" required>
+              <option value="" disabled selected>Pilih produk</option>
+              <option>Keranjang Anyam Sentosa</option>
+              <option>Tudung Saji Rumah Kita</option>
+              <option>Tampah Hias Sawah Elok</option>
+              <option>Wadah Buah Panen Pagi</option>
+              <option>Tas Anyam Jalan Pagi</option>
+              <option>Keranjang Serbaguna Rapi Selalu</option>
+              <option>Keranjang Belanja Pasar Pagi</option>
+              <option>Tempat Tisu Meja Rapi</option>
+              <option>Gantungan Lampu Cahaya Senja</option>
+              <option>Tempat Sampah Bersih Selalu</option>
+              <option>Wadah Buah Segar Rumah</option>
+              <option>Vas Bunga Kuntum Desa</option>
+              <option>Lainnya / Custom</option>
+            </select>
+            <span class="error-msg" id="err-produkPilihan"></span>
+          </div>
+          <div class="form-row">
+            <label for="pesan">Catatan Pesanan</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              rows="4"
+              placeholder="Jumlah, warna, atau permintaan khusus lainnya"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Kirim Pesanan
+          </button>
+          <p class="form-success" id="formSuccess" hidden>
+            Terima kasih! Pesananmu sudah kami terima, tim kami akan menghubungi
+            lewat WhatsApp secepatnya.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== KERANJANG FLOATING ===== -->
+    <div class="cart-fab" id="cartFab">
+      <button id="cartToggle" aria-label="Lihat keranjang belanja">
+        🧺 <span id="cartCount">0</span>
+      </button>
+      <div class="cart-panel" id="cartPanel" hidden>
+        <h4>Keranjang Belanja</h4>
+        <ul id="cartList" class="cart-list"></ul>
+        <p class="cart-empty" id="cartEmptyMsg">Keranjang masih kosong.</p>
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cartTotal">Rp 0</strong>
+        </div>
+        <a href="#kontak" class="btn btn-primary btn-full" id="cartCheckout"
+          >Lanjut Pesan</a
+        >
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Logo Ny. Antonia" class="footer-logo" />
+          <p>Kerajinan Tangan<br />Ny. Antonia</p>
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Kerajinan Tangan Ny. Antonia. Dibuat
+          dengan bangga oleh keluarga pengrajin Watulajar, Riung, Ngada.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
